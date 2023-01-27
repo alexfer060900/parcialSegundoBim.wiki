@@ -1,4 +1,6 @@
 Se jugaron: 145 torneos en el 2022
+Los nombres de los torneos son: List(Atp Cup, Adelaide 1, Melbourne, Adelaide 2, Sydney, Australian Open, Cordoba, Montpellier, Pune, Buenos Aires, Rotterdam, Dallas, Delray Beach, Doha, Rio de Janeiro, Marseille, Acapulco, Dubai, Santiago, Indian Wells Masters, Miami Masters, Houston, Marrakech, Monte Carlo Masters, Barcelona, Belgrade , Estoril, Munich, Madrid Masters, Rome Masters, Geneva, Lyon, Roland Garros, s Hertogenbosch, Stuttgart, Halle, Queen's Club, Mallorca, Eastbourne, Wimbledon, Bastad, Newport, Hamburg, Gstaad, Atlanta, Kitzbuhel, Umag, Los Cabos, Washington, Canada Masters, Cincinnati Masters, Winston-Salem, Us Open, San Diego, Metz, Laver Cup, Seoul, Sofia, Tel Aviv, Astana, Tokyo, Florence, Gijon, Naples, Stockholm, Antwerp, Basel, Vienna, Paris Masters, NextGen Finals, Tour Finals, Davis Cup Finals RR, Davis Cup Finals SF, Davis Cup Finals QF, Davis Cup Finals F, Davis Cup QLS R1, Davis Cup WG1 R1, Davis Cup WG1 PO, Davis Cup WG2 R1, Davis Cup WG2 PO)
+
 
 List((R,4910), (L,794), (U,125))
 Esta lista refiere que hubo una frecuencia de 4910 para jugadores diestros, 794 para zurdos y 125 que consideran que son buenos con ambas manos.
