@@ -19,3 +19,6 @@ El promedio es: 3.3585875899897153
 El numero de minutos mas alto es: 324.0
 El numero de minutos mas bajo es: 15.0
 El promedio de minutos jugados es: 116.17842165459398
+
+/ Pregunta: Dado un nombre especifico, encontrar cual ha sido el menor tiempo en el que ha ganado, a quien le gano, el puntaje y el nombre del torneo.
+(Basel,Felix Auger Aliassime,Miomir Kecmanovic,49,6-1 6-0)
